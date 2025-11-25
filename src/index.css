@@ -130,3 +130,47 @@ footer {
   font-size: 14px;
   color: rgba(0, 0, 0, 0.6);
 }
+
+.weather-forecast {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 30px;
+  gap: 5px;
+}
+
+.weather-forecast-day {
+  border-radius: 30px;
+  padding: 15px 8px;
+  background: radial-gradient(
+    1091px at 106.5% 111.5%,
+    #f8e7e7 0.1%,
+    #724060 42.2%,
+    #724060 74.3%,
+    #724060 100.2%
+  );
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.weather-forecast-date {
+  text-align: center;
+  color: rgba(114, 64, 96, 0.8);
+  font-size: 16px;
+  line-height: 20px;
+  margin-bottom: 10px;
+}
+
+.weather-forecast-icon {
+  font-size: 25px;
+  text-align: center;
+}
+.weather-forecast-temperatures {
+  text-align: center;
+  color: rgba(114, 64, 96, 0.8);
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+}
+
+.weather-forecast-temperature {
+  padding: 0 5px;
+}
