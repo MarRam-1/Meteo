@@ -1,0 +1,126 @@
+body {
+  font-family: "Roboto", sans-serif;
+}
+
+a {
+  color: #724060;
+}
+
+.weather-app {
+  background: #f8e7e7;
+  max-width: 500px;
+  margin: 45px auto;
+  box-shadow: 0 30px 50px rgba(65, 50, 100, 0.08);
+  border-radius: 16px;
+  padding: 30px 10px;
+}
+
+header {
+  padding: 0 0 30px 0;
+  text-align: center;
+}
+
+.search-form-input {
+  background-color: rgba(160, 112, 161, 0.3);
+  border: none;
+  border-radius: 30px;
+  width: 40%;
+  font-size: 16px;
+  padding: 15px 20px;
+}
+
+.search-form-button {
+  background-color: rgba(160, 112, 161, 0.3);
+  padding: 15px 20px;
+  border: none;
+  font-size: 16px;
+  margin-left: 5px;
+  border-radius: 30px;
+  color: #724060;
+}
+
+.search-form-input::placeholder {
+  color: #724060;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.weather-app-data {
+  border: none;
+  padding: 20px 30px;
+  text-align: center;
+  border-radius: 15px;
+  background: radial-gradient(
+    1091px at 106.5% 111.5%,
+    #f8e7e7 0.1%,
+    #724060 42.2%,
+    #724060 74.3%,
+    #724060 100.2%
+  );
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+  width: 50%;
+}
+
+.weather-app-city {
+  margin: 0;
+  font-size: 38px;
+  line-height: 48px;
+  color: #fdf3f3;
+  text-shadow: 0px 2px 7px rgba(0, 0, 0, 0.5);
+}
+
+.weather-app-details {
+  font-size: 16px;
+  padding: 10px 30px;
+  text-align: center;
+  color: rgba(114, 64, 96, 0.5);
+  line-height: 24px;
+  font-weight: 500;
+  border: none;
+  border-radius: 15px;
+  background: #fdf3f3;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+  width: 50%;
+}
+
+.weather-app-details strong {
+  color: #724060;
+}
+
+.weather-app-temperature-container {
+  display: flex;
+}
+
+.weather-app-icon {
+  font-size: 44px;
+  margin-top: 22px;
+}
+
+.weather-app-temperature {
+  font-size: 88px;
+  color: #fdf3f3;
+  text-shadow: 0px 2px 7px rgba(0, 0, 0, 0.5);
+  margin-left: 10px;
+  font-weight: bold;
+}
+
+.weatehr-app-unit {
+  margin-top: 16px;
+  font-size: 28px;
+  color: #fdf3f3;
+  text-shadow: 0px 2px 7px rgba(0, 0, 0, 0.5);
+}
+
+footer {
+  border-top: 1px solid #f9f7fe;
+  padding: 30px 0 0 0;
+  text-align: center;
+  font-size: 14px;
+  color: rgba(0, 0, 0, 0.6);
+}
